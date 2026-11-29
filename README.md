@@ -4,6 +4,10 @@
 
 Instacart · State&nbsp;Farm · University&nbsp;of&nbsp;Illinois&nbsp;Urbana-Champaign
 
+### Open source
+
+- **SciPy.** Co-author of a fix to `scipy.integrate.solve_bvp` for complex-valued problems ([scipy/scipy#26900](https://github.com/scipy/scipy/pull/26900), merged for SciPy 2.0.0).
+
 ### Research
 
 - **Statistics of test-time scaling.** Repeated sampling from one model treated as cluster sampling: the design effect caps the effective sample size at a correlation ceiling `1/ρ`, and majority voting hits a separate modal ceiling ([arXiv:2606.28661](https://arxiv.org/abs/2606.28661), [code](https://github.com/bay-yearick-lab/sampling-ceilings)).
