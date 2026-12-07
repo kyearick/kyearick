@@ -6,6 +6,7 @@ Instacart · State&nbsp;Farm · University&nbsp;of&nbsp;Illinois&nbsp;Urbana-Cha
 
 ### Open source
 
+- **PETSc.** Co-author of single-precision support for `PCAMGX`, the NVIDIA AmgX GPU multigrid preconditioner ([petsc/petsc!9911](https://gitlab.com/petsc/petsc/-/merge_requests/9911), merged).
 - **SciPy.** Co-author of a fix to `scipy.integrate.solve_bvp` for complex-valued problems ([scipy/scipy#26900](https://github.com/scipy/scipy/pull/26900), merged for SciPy 2.0.0).
 
 ### Research
